@@ -200,9 +200,6 @@ GND  -----| GND           |
 
 ## Expected Output
 
-![Uploading Gemini_Generated_Image_s9x1jas9x1jas9x1.png…]()
-
-
 ### Bright Condition
 
 ~~~text
